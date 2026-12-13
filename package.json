@@ -1,0 +1,12 @@
+{
+  "name": "qa-lab-playwright",
+  "version": "1.0.0",
+  "description": "Automated E2E test suite for AcademyBugs.com (ЯПЗ ПЗ 13-16)",
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}
